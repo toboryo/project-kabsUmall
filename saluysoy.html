@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saluysoy Stores - KabsUmall</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        href="styles/for-all.css"
+        rel="stylesheet"
+    >
+</head>
+
+<body class="stores-body" data-location="Saluysoy">
+
+    <nav class="navbar navbar-dark" style="background-color: #10251B;">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                KabsUmall
+            </a>
+
+            <a href="view.html" class="btn btn-outline-light">
+                Back
+            </a>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <h1 class="stores-header-text fw-bold mb-2">Saluysoy</h1>
+
+        <p class="text-light mb-4">
+            Browse stores available in Saluysoy.
+        </p>
+
+        <div id="store-list"
+             class="text-light row g-4">
+
+            <p>Loading stores...</p>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="javascript/config.js"></script>
+    <script src="javascript/stores.js" defer></script>
+
+</body>
+</html>

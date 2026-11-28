@@ -1,0 +1,30 @@
+/* login.html, forgot.html, dashboard.html, stores*/
+.login-body, .fp-body, .rp-body, .db-body, .stores-body{
+    background-color: #111412;
+}
+
+.login-border, .fp-border, .rp-border, .db-border, .stores-border{
+    background-color: #191D1A;
+    border-radius: 10px;
+}
+
+.login-header-text, .fp-header-text, .rp-header-text, .db-header-text, .stores-header-text{
+    color: #3ECF8E;
+}
+
+.login-form-text, .register-form-text, .fp-form-text, .fp-text, .rp-form-text, .db-text{
+    color: #FFFFFF;
+}
+
+.login-border-log, .login-button, .fp-reset-link, .rp-update-button, .db-button, .stores-button{
+    background-color: #3ECF8E;
+    color: #36200e;
+}
+
+.login-forgot-pass-link, .login-back-link, .fp-back{
+    color: #ffffff;
+    text-decoration: none;
+}
+ 
+
+
